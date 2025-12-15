@@ -1,16 +1,19 @@
-# flights_app
+Flight Status App
 
-A new Flutter project.
+Flutter application built as part of an assignment.
 
-## Getting Started
+ Features
+- Fetches flight data from API
+- Auto-updating flight status without manual refresh
+- Arrivals and Departures segregation
+- Clean and scrollable UI
 
-This project is a starting point for a Flutter application.
+## API Used
+https://media1.trypx.app/test/flights/city/BOM
 
-A few resources to get you started if this is your first Flutter project:
+ Tech Stack
+- Flutter
+- Provider
+- HTTP
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
